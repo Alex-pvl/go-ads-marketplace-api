@@ -1,0 +1,10 @@
+bind_address = ":8082"
+log_level = "info"
+front_origin_url = "http://localhost:3000"
+local_origin_url = "http://localhost:3000"
+
+# tarantool
+tarantool_address = ":3301"
+username = "username"
+password = "password"
+timeout = 3
